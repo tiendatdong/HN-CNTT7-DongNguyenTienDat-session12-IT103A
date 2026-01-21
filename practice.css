@@ -1,0 +1,69 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+max-width: 1200px;
+margin: 0 auto;
+}
+.header{
+    width: 100%;
+    height: 60px;
+    padding: 0 350px;
+    background-color: #0b60dc;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    left: 0;
+    top: 0;
+    right: 0;
+    gap: 20px;
+}
+.header .container{
+    width: 1200px;
+    display: flex;
+    justify-content: space-between;
+}
+.list-link{
+    display: flex;
+}
+.progress-container{
+    width: 300px;
+    height: 10px;
+    border-radius: 10px;
+    border: 1px solid #dadada;
+}
+.progress-value{
+    height: 100%;
+    background-color: #0b60dc;
+    border-radius: 10px;
+}
+/* Responsive mobile */ 
+@media screen and (max-width: 480px) {
+    .list-link,
+    .search{
+        display: none;
+    }
+    .icon-bar{
+        display: block;
+    }
+}
+
+/* Responsive tables */
+@media screen and (min-width:481px) and (max-width: 768px) {
+    .list-link,
+    .search{
+        display: none;
+    }
+}
+/* Responsive desktop small */
+@media screen and (min-width:769px) and (max-width: 1279px) {
+}
+
+/* Responsive desktop large */
+@media screen and (min-width: 1280px) {
+
+}

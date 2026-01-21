@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+        *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+.header {
+    background-color: #7952b3;
+    height: 80px;
+    color: #ffffff;
+    padding: 0 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.navbar {
+
+}
+
+.header-right {
+
+}
+
+.icon-bar{
+    display: none;
+}
+
+.list-course {
+    padding: 40px;
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+.course-item {
+    border: 1px solid black;
+    height: 200px;
+}
+
+
+/* Responsive mobile */ 
+@media screen and (max-width: 480px) {
+    body{
+        background-color: aqua;
+    }
+
+    .icon-bar{
+        display: block;
+    }
+    .button-download{
+        display: none;
+    }
+
+    .navbar{
+        display: none;
+    }
+
+    .course-item{
+        width: 100%;
+    }
+}
+
+/* Responsive tables */
+@media screen and (min-width:481px) and (max-width: 768px) {
+    body{
+        background-color: yellow;
+    }
+
+    .course-item{
+        /* width: calc((100% - 16px) / 2); */
+        flex: 0 0 calc((100% - 16px) / 2);
+    }
+}
+
+
+/* Responsive desktop small */
+@media screen and (min-width:769px) and (max-width: 1279px) {
+    body{
+        background-color: blue;
+    }
+
+    .course-item{
+        /*width: calc((100% - 32px) / 3);*/
+        flex: 0 0 calc((100% - 32px) / 3);
+    }
+}
+
+/* Responsive desktop large */
+@media screen and (min-width: 1280px) {
+    body{
+        background-color: gray;
+    }
+
+    .course-item{
+        /*width: calc((100% - 48px) / 4);*/
+        flex: 0 0 calc((100% - 48px) / 4);
+    }
+}
+    </style>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-left">
+        <h3>Logo</h3>
+        <nav class="navbar">
+          <span>Home</span>
+          <span>About</span>
+          <span>Contact</span>
+        </nav>
+      </div>
+      <div class="header-right">
+        <div class="icon-bar">&#8801</div>
+        <button class="button-dowload">Dowload</button>
+      </div>
+    </header>
+    <!--Danh sách khóa học-->
+    <div class="list-course">
+        <div class="course-item">1</div>
+        <div class="course-item">2</div>
+        <div class="course-item">3</div>
+        <div class="course-item">4</div>
+        <div class="course-item">5</div>
+        <div class="course-item">6</div>
+        <div class="course-item">7</div>
+        <div class="course-item">8</div>
+    </div>
+  </body>
+</html>
